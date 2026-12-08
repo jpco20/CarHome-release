@@ -1,0 +1,4 @@
+{
+  "carhome": { "versionCode": 230, "versionName": "1.130", "apk": "CarHome.apk" },
+  "wifi":    { "versionCode": 206, "versionName": "1.106", "apk": "CarHomeWiFi.apk" }
+}
